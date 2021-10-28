@@ -16,5 +16,8 @@
 ## Design
 [Figma 바로가기](https://www.figma.com/file/uggyNZBxU9frZ84k082PtI/BMPuzzle?node-id=0%3A1)
 
+## BackLog
+[백로그](https://docs.google.com/spreadsheets/d/1h7RNi-NibI2GsAK15jsnJgdHnt7Y4MN4I2SjvHIS0pM/edit#gid=0)
+
 ## Reference
 https://www.jigsawexplorer.com/
