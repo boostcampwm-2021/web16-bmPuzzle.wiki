@@ -1,4 +1,4 @@
-## 🎃 1주차 스터디
+### 🎃 1주차 스터디
 [👻 TypeScript](https://scientific-gouda-c67.notion.site/typescript-2c38e5b229b84f869e28ac2d138f8048)
 
 [🧻 Paper.js](https://scientific-gouda-c67.notion.site/paper-js-e26d92696b5b49a38b238d3b1dba65bc)
