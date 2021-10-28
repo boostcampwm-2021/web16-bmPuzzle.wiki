@@ -213,7 +213,7 @@
 <br/>
 
 ### 🍑  Gant Chart
-![chart2](https://user-images.githubusercontent.com/50865204/139173431-f068adf5-07f3-49c0-8162-812cc8b7f590.png)
+![간트차트](https://user-images.githubusercontent.com/42104898/139263045-c9b8a751-4fb7-43c3-a17d-3b72e16c107e.jpg)
 
 <br/>
 
@@ -225,4 +225,4 @@
 
 ### 🍍  백로그
 
-![그림1](https://user-images.githubusercontent.com/42104898/139200925-6a4306b1-3a60-44fc-b805-2b330dca3671.png)
+![백로그](https://user-images.githubusercontent.com/42104898/139263314-cbff4a2a-a95f-4c62-beb8-ef7ec1db80ce.jpg)
