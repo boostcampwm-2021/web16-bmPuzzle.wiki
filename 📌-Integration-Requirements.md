@@ -1,6 +1,6 @@
 ### 🍎  시스템 구성도(C4 Model)
 
-[프레젠테이션1.pptx](https://1drv.ms/p/s!Alamft7NioXimgYkclwJmcKyWWFB?e=rfVEWa)
+[⚙️ 시스템 구성도 ⚙️](https://1drv.ms/p/s!Alamft7NioXimgYkclwJmcKyWWFB?e=rfVEWa)
 ![Slide1](https://user-images.githubusercontent.com/42104898/138809651-2fc8536f-afc3-4b74-99dc-ebd96569f230.jpg)
 ![Slide2](https://user-images.githubusercontent.com/42104898/138809653-357e89af-e70f-414e-a8f1-558b34a0431a.jpg)
 
