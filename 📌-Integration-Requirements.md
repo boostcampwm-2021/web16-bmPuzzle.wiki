@@ -1,4 +1,4 @@
-### 🍎  시스템 구성도(C4 Model)
+### 🍎  시스템 구성도
 
 [⚙️ 시스템 구성도 ⚙️](https://1drv.ms/p/s!Alamft7NioXimgYkclwJmcKyWWFB?e=rfVEWa)
 ![Slide1](https://user-images.githubusercontent.com/42104898/138809651-2fc8536f-afc3-4b74-99dc-ebd96569f230.jpg)
