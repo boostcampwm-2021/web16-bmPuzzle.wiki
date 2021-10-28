@@ -1,8 +1,3 @@
-.center {
-  display: block;
-  margin: auto;
-}
-
 ### 🚗 AUDI_PEOPLE
 
 | J157_이재영 | J064_김하정 | J133_유진 | J178_장진희 |
