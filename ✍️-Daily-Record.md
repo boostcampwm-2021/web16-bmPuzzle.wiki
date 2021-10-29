@@ -5,6 +5,7 @@
 |211026|[10.26](https://scientific-gouda-c67.notion.site/1-211026-f199aeabb6314451841e09002fc42584)|
 |211027|[10.27](https://scientific-gouda-c67.notion.site/211027-e28f784db94b46ae9a06555f674662cf)|
 |211028|[10.28](https://scientific-gouda-c67.notion.site/211028-2b1b6463be9548daa1462ae52fc64ae6)|
+|211029|[10.29](https://scientific-gouda-c67.notion.site/211029-9b66410b1fd74df0a752268feff675a1)|
 
 <br/>
 
