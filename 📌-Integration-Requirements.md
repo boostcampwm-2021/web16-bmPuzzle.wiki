@@ -212,7 +212,7 @@
 
 <br/>
 
-### 🍑  Gant Chart
+### 🍑  Gantt Chart
 ![간트차트](https://user-images.githubusercontent.com/42104898/139263045-c9b8a751-4fb7-43c3-a17d-3b72e16c107e.jpg)
 
 <br/>
