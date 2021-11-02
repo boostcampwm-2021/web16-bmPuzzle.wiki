@@ -19,3 +19,4 @@
 ### 🚀 팀 회고록
 |날짜|링크|
 |---|---|
+|1주차|[10.29](https://scientific-gouda-c67.notion.site/1-b13ee99fbe5441adb09bfcabb230437b)|
