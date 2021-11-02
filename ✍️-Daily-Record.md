@@ -11,9 +11,7 @@
 
 ### 🔥 스프린트 계획 회의록
 |날짜|링크|
-|---|---|
-|1주차|[10.29](https://scientific-gouda-c67.notion.site/1-b13ee99fbe5441adb09bfcabb230437b)|
-|2주차|[11.01](https://scientific-gouda-c67.notion.site/211101-8bf3d1cf32f24f39b7f9d9000000ba48)|
+|---|---||2주차|[11.01](https://scientific-gouda-c67.notion.site/211101-8bf3d1cf32f24f39b7f9d9000000ba48)|
 <br/>
 
 ### 🚀 팀 회고록
