@@ -6,7 +6,7 @@
 |211027|[10.27](https://scientific-gouda-c67.notion.site/211027-e28f784db94b46ae9a06555f674662cf)|
 |211028|[10.28](https://scientific-gouda-c67.notion.site/211028-2b1b6463be9548daa1462ae52fc64ae6)|
 |211029|[10.29](https://scientific-gouda-c67.notion.site/211029-9b66410b1fd74df0a752268feff675a1)|
-
+|211102|[11.02](https://scientific-gouda-c67.notion.site/211102-90a46669a34a445aade6fd1c4f51dab4)|
 <br/>
 
 ### 🔥 스프린트 계획 회의록
