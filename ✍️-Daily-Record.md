@@ -21,3 +21,4 @@
 |날짜|링크|
 |---|---|
 |1주차|[10.29](https://scientific-gouda-c67.notion.site/1-b13ee99fbe5441adb09bfcabb230437b)|
+|2주차|[11.05](https://scientific-gouda-c67.notion.site/2-1274590636b9456ab77a700178fd152e)|
