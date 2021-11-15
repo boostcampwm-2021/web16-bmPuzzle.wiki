@@ -19,6 +19,7 @@
 |---|---|
 |2주차|[11.01](https://scientific-gouda-c67.notion.site/211101-8bf3d1cf32f24f39b7f9d9000000ba48)|
 |3주차|[11.08](https://scientific-gouda-c67.notion.site/211108-ddc616ee54574891b663d498ba3a1e23)|
+|4주차|[11.15](https://www.notion.so/211115-8506d9199235403abbf80b3723a773a4)|
 <br/>
 
 ### 🚀 팀 회고록
