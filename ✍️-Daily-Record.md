@@ -31,3 +31,4 @@
 |1주차|[10.29](https://scientific-gouda-c67.notion.site/1-b13ee99fbe5441adb09bfcabb230437b)|
 |2주차|[11.05](https://scientific-gouda-c67.notion.site/2-1274590636b9456ab77a700178fd152e)|
 |3주차|[11.12](https://scientific-gouda-c67.notion.site/3-f99e72eb1d544924a2db6d816d7f092c)|
+|4주차|[11.19](https://scientific-gouda-c67.notion.site/4-da3d7e03a3914155ad3acc146bb817dc)|
