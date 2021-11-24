@@ -31,5 +31,16 @@
 
 <br/>
 
+### 📊 환경변수 목록
+#### BE
+`.env`, `.env.dev`
+|PORT|NODE_ENV|DB_USERNAME|DB_PASSWORD|DATABASE|DB_HOST|
+|---|---|---|---|---|---|
+|5000|production|-|-|your database name|your host|
+#### FE
+`.env`
+|REACT_APP_CLIENT_ID|REACT_APP_NODE_ENV|REACT_APP_API_URL|REACT_APP_STATIC_URL|
+|---|---|---|---|
+|**REACT_APP_KAKAO_KEY**|**REACT_APP_ROOT_URL**|**REACT_APP_CLIENT_URL**|
 ### 🔥 Reference
 [🧩 Jiasaw puzzle 바로가기 ](https://www.jigsawexplorer.com/)
