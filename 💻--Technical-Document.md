@@ -20,3 +20,7 @@
 [🙀 Ransomware](https://scientific-gouda-c67.notion.site/7fd50d1085a24a50994df761703d21fe)
 
 [👾 Throttle & Debounce](https://scientific-gouda-c67.notion.site/Throttle-Debounce-0240b3d5b0e14492ba81dd4da5614b3c)
+
+[👁️‍🗨️ Github action](https://scientific-gouda-c67.notion.site/Github-action-026669e6d24349dc8aeb84c015fd1745)
+
+[🚘 Access Control](https://scientific-gouda-c67.notion.site/e030738c0dc4440da286d9ed855fd643)
