@@ -11,4 +11,12 @@
 
 [🧹 prettier & eslint](https://scientific-gouda-c67.notion.site/prettier-eslint-48ab88511e554bb0804e24a8aea6bf71)
 
-[🔫 trouble shooting](https://scientific-gouda-c67.notion.site/3f436f7b2d404b95bf4dd3df902f20be)
+[🔫 Trouble Shooting](https://scientific-gouda-c67.notion.site/3f436f7b2d404b95bf4dd3df902f20be)
+
+[🧩 Puzzle Matching](https://scientific-gouda-c67.notion.site/e57e5d76646441c994a1fa9efae50d4f)
+
+[🚂 Socket Link](https://scientific-gouda-c67.notion.site/socket-7b33b4f6e60848fba9d5005f2c0867f7)
+
+[🙀 Ransomware](https://scientific-gouda-c67.notion.site/7fd50d1085a24a50994df761703d21fe)
+
+[👾 Throttle & Debounce](https://scientific-gouda-c67.notion.site/Throttle-Debounce-0240b3d5b0e14492ba81dd4da5614b3c)
