@@ -18,6 +18,7 @@
 |211123|[11.23](https://scientific-gouda-c67.notion.site/211123-73d7b5db8fe04856bf48213be618c769)|
 |211124|[11.24](https://scientific-gouda-c67.notion.site/211124-76f72a2c833a490ca7799dec2ab09426)|
 |211125|[11.25](https://scientific-gouda-c67.notion.site/211125-64411111f19047ffb9299ba6bc20cc8a)|
+|211130|[11.30](https://scientific-gouda-c67.notion.site/211130-e7d9416440814ca086601926e71cd995)|
 <br/>
 
 ### 🔥 스프린트 계획 회의록
