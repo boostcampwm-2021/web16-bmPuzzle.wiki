@@ -17,7 +17,7 @@
 <br/>
 
 ### 📝 NOTION
-[✏️ Wiki Notion 바로가기](https://scientific-gouda-c67.notion.site/W16-f5929adfca6c4b7289d268a74dc354a3)
+[✏️ Wiki Notion 바로가기](https://grey-periwinkle-1d8.notion.site/Web16-BMPUZZLE-2717477b1d6c4738b18c70cc2ac62036)
 
 <br/>
 
